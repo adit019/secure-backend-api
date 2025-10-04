@@ -1,0 +1,11 @@
+﻿{
+  "info": { "name": "Secure Backend API", "_postman_id": "demo-collection", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" },
+  "item": [
+    { "name": "healthz", "request": { "method": "GET", "url": "{{base}}/healthz" } },
+    { "name": "register", "request": { "method": "POST", "header":[{"key":"Content-Type","value":"application/json"}],
+        "body": {"mode":"raw","raw":"{\"username\":\"alice\",\"password\":\"s3cret\"}"}, "url": "{{base}}/auth/register" } },
+    { "name": "login", "request": { "method": "POST", "header":[{"key":"Content-Type","value":"application/json"}],
+        "body": {"mode":"raw","raw":"{\"username\":\"alice\",\"password\":\"s3cret\"}"}, "url": "{{base}}/auth/login" } }
+  ],
+  "variable": [{ "key": "base", "value": "http://localhost:8000" }]
+}

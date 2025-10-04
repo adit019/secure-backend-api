@@ -1,0 +1,15 @@
+﻿[build-system]
+requires = ["setuptools>=68", "wheel"]
+
+[project]
+name = "secure-backend-api"
+version = "0.1.0"
+description = "Secure REST API with Flask, JWT auth, SQLite, and threaded task runner"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "Flask>=3.0.0",
+  "PyJWT>=2.8.0",
+  "passlib[bcrypt]>=1.7.4",
+  "pydantic>=2.7.0"
+]
