@@ -39,14 +39,11 @@ pip install -r requirements.txt
 python -m src.app
 Health:
 
-bash
-Copy code
-curl http://localhost:8000/healthz
 🔑 Auth & Tasks – cURL
 bash
 Copy code
 # Register
-curl -s -X POST http://localhost:8000/auth/register \
+curl -s 
   -H "Content-Type: application/json" \
   -d '{"username":"alice","password":"s3cret"}'
 
@@ -54,12 +51,12 @@ curl -s -X POST http://localhost:8000/auth/register \
 TOKEN=
 
 # Create task
-curl -s -X POST http://localhost:8000/tasks \
+curl -s
   -H "Authorization: Bearer " -H "Content-Type: application/json" \
   -d '{"title":"demo"}'
 
 # List tasks
-curl -s -H "Authorization: Bearer " http://localhost:8000/tasks
+curl -s -H 
 🧪 Testing
 bash
 Copy code
