@@ -16,7 +16,7 @@ A production-style **REST API** demonstrating:
 
 ---
 
-## 🏗 Architecture
+##  Architecture
 
 `	ext
 Flask (WSGI)
@@ -25,7 +25,7 @@ Flask (WSGI)
    └── /tasks[...]     → JWT-gated CRUD + /run → ThreadPoolExecutor job
 SQLite (parameterized queries)
 Pydantic (request validation) → jsonify() responses only (no templates)
-🚀 Quick Start
+ Quick Start
 bash
 Copy code
 python -m venv .venv
@@ -39,7 +39,7 @@ pip install -r requirements.txt
 python -m src.app
 Health:
 
-🔑 Auth & Tasks – cURL
+ Auth & Tasks – cURL
 bash
 Copy code
 # Register
@@ -57,11 +57,11 @@ curl -s
 
 # List tasks
 curl -s -H 
-🧪 Testing
+ Testing
 bash
 Copy code
 pytest -q
-🔒 Security Notes
+ Security Notes
 JWT signed with HS256 (rotate JWT_SECRET; set short TTL via JWT_TTL_MIN).
 
 No SQL string building — all DB access uses ? placeholders.
@@ -72,7 +72,8 @@ JSON only responses — no HTML rendering → mitigates reflected XSS.
 
 Add a reverse-proxy (nginx) + TLS in deployment.
 
-📦 Project Structure
+ Project Structure
+ --
 bash
 Copy code
 src/
@@ -84,9 +85,11 @@ src/
 tests/
   test_api.py
 postman/collection.json
-🧰 CI
+ CI
+ --
 GitHub Actions workflow installs deps and runs pytest. See .github/workflows/ci.yml.
 
-📜 License
+License
+--
 Copyright © 2025 Adit Sharma.
 All rights reserved. See LICENSE.
